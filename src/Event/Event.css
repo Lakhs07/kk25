@@ -1,0 +1,60 @@
+.head{
+    color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+  :root{
+      --gap: 1rem;
+      --card-min: 180px; /* minimum card width */
+      --card-max: 1fr;
+      --bg: #f6f8fb;
+      --card-bg: #ffffff;
+      --accent: #0f62fe;
+      --muted: #6b7280;
+      --radius: 12px;
+      --shadow: 0 6px 18px rgba(15, 30, 60, 0.08);
+      --fw-heading: 600;
+    }
+ /* Grid container */
+    .grid{
+      margin: 10vh 10vw 5vh 10vw;
+      display:grid;
+      gap:var(--gap);
+      grid-template-columns: repeat(auto-fit, minmax(var(--card-min), var(--card-max)));
+      align-items:start;
+    }
+     .meta{
+      font-size:0.88rem;
+      color:var(--muted);
+    }
+
+
+    /* Card */
+    .card{
+      background:var(--card-bg);
+      padding:18px;
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      min-height :80px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      transition:transform .18s ease, box-shadow .18s ease;
+      border:1px solid rgba(15,23,42,0.03);
+    }
+    .card:focus,
+    .card:hover{
+      transform:translateY(-6px);
+      box-shadow: 0 14px 30px rgba(2,6,23,0.12);
+      outline: none;
+    }
+
+    /* Competition name */
+    .comp-name{
+      font-size:1.05rem;
+      font-weight:var(--fw-heading);
+      margin:0 0 6px 0;
+      color: #0b1220;
+    }
